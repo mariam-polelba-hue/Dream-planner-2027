@@ -1,0 +1,8 @@
+Dream Life Planner 2027 - version en ligne (GitHub Pages)
+
+Mets TOUS les fichiers de ce dossier à la racine de ton dépôt GitHub :
+index.html, manifest.webmanifest, sw.js, icon.svg, icon-192.png, icon-512.png (et .nojekyll si GitHub l'accepte).
+
+Tes données ne sont jamais envoyées sur GitHub : elles restent sur chaque appareil.
+Pour passer tes données de l'ordinateur au téléphone : Réglages > Sauvegarde > Télécharger, puis sur le téléphone : Réglages > Restaurer.
+Pour mettre l'app à jour plus tard : remplace index.html (et sw.js) dans le dépôt par la nouvelle version.
